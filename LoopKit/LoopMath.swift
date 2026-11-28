@@ -13,7 +13,7 @@ import HealthKit
 public enum LoopMath {
 
     /// The interval over which to aggregate changes in glucose for retrospective correction
-    public static let retrospectiveCorrectionGroupingInterval = TimeInterval(minutes: 30)
+    public static let retrospectiveCorrectionGroupingInterval = TimeInterval(minutes: 20)
     public static let retrospectiveCorrectionEffectDuration = TimeInterval(hours: 1)
 
 
